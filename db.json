@@ -1,0 +1,51 @@
+{
+  "songs": [
+    { "id": 1, "title": "Commas", "artist": "Ayra Starr", "src": "music/ayra_starr_commas_lyric_video_mp3_73841.mp3" },
+    { "id": 2, "title": "With You", "artist": "Chris Brown", "src": "music/Chris Brown - With You (Official HD Video).mp3" },
+    { "id": 3, "title": "It's Giving Christmas", "artist": "Chris Brown", "src": "music/chris_brown_it_s_giving_christmas_mp3_77886.mp3" },
+    { "id": 4, "title": "Questions", "artist": "Chris Brown", "src": "music/chris_brown_questions_official_video_mp3_77339.mp3" },
+    { "id": 5, "title": "Who's That Chick", "artist": "David Guetta feat Rihanna", "src": "music/David Guetta feat Rihanna - Who's That Chick_ (Lyric video).mp3" },
+    { "id": 6, "title": "Assurance", "artist": "Davido", "src": "music/davido_assurance_official_video_mp3_71920.mp3" },
+    { "id": 7, "title": "Kante", "artist": "Davido ft. Fave", "src": "music/davido_kante_official_audio_ft._fave_mp3_73530.mp3" },
+    { "id": 8, "title": "Wild Thoughts", "artist": "DJ Khaled ft Rihanna, Bryson Tiller", "src": "music/DJ Khaled   Wild Thoughts Official Video ft  Rihanna, Bryson Tiller.mp3" },
+    { "id": 9, "title": "Fair Trade", "artist": "Drake ft. Travis Scott", "src": "music/drake_fair_trade_audio_ft._travis_scott_mp3_5845.mp3" },
+    { "id": 10, "title": "Love Don't Cost a Dime", "artist": "Magixx feat. Ayra Starr", "src": "music/magixx_love_don_t_cost_a_dime_re-up_feat._ayra_starr_official_music_video_mp3_53572.mp3" },
+    { "id": 11, "title": "Moment 4 Life", "artist": "Nicki Minaj ft. Drake", "src": "music/nicki_minaj_moment_4_life_mtv_version_ft._drake_mp3_79039.mp3" },
+    { "id": 12, "title": "What's My Name", "artist": "Rihanna ft. Drake", "src": "music/Rihanna - What's My Name_ ft. Drake.mp3" },
+    { "id": 13, "title": "Don't Stop the Music", "artist": "Rihanna", "src": "music/rihanna_don_t_stop_the_music_mp3_77378.mp3" },
+    { "id": 14, "title": "Hate That I Love You", "artist": "Rihanna ft. Ne-Yo", "src": "music/rihanna_hate_that_i_love_you_audio_ft._ne-yo_mp3_78599.mp3" },
+    { "id": 15, "title": "Take a Bow", "artist": "Rihanna", "src": "music/rihanna_take_a_bow_mp3_69307.mp3" },
+    { "id": 16, "title": "Broken Clocks", "artist": "SZA", "src": "music/sza_broken_clocks_audio_mp3_77588.mp3" },
+    { "id": 17, "title": "Snooze", "artist": "SZA", "src": "music/sza_snooze_official_video_mp3_72936.mp3" },
+    { "id": 18, "title": "Rich Baby Daddy", "artist": "Drake ft Sexyy Red, SZA", "src": "music/y2mate.com - Drake   Rich Baby Daddy Lyrics ft Sexyy Red  SZA.mp3" }
+  ],
+  "videos": [
+    { "id": 1, "title": "Ariana Grande - One Last Time (Lyric Video)", "src": "video/Ariana_Grande_-_One_Last_Time_(Lyric_Video).mp4" },
+    { "id": 2, "title": "Ayra Starr & Rema - Who's Dat Girl (Lyric video)", "src": "video/Ayra Starr & Rema - Who's Dat Girl (Lyric video) - Ayra Starr (144p, h264).mp4" },
+    { "id": 3, "title": "Esir - Moss Moss ft Brenda", "src": "video/esir  moss moss ft brenda_2.mp4" },
+    { "id": 4, "title": "Esir - Hamnitishi", "src": "video/Esir - hamnitishi.mp4" },
+    { "id": 5, "title": "Mawhoo, Jazzworx, Thukuthela, GLCeejay - Uzizwa Kanjani", "src": "video/Mawhoo, Jazzworx, Thukuthela, GLCeejay - Uzizwa Kanjani.mp4" },
+    { "id": 6, "title": "Sauti Sol - My Everything ft. India.Arie", "src": "video/Sauti Sol - My Everything ft. India.Arie.mp4" }
+  ],
+  "images": [
+    { "id": 1, "src": "Images/0x1900-000000-80-0-0 (1).jpg" },
+    { "id": 2, "src": "Images/0x1900-000000-80-0-0.jpg" },
+    { "id": 3, "src": "Images/4eaff605eab8ea200a00001a.webp" },
+    { "id": 4, "src": "Images/5a1de0da6c9a5.webp" },
+    { "id": 5, "src": "Images/ab67616d0000b273ab647295c0c97446c1f1a3b5.jpeg" },
+    { "id": 6, "src": "Images/ab67616d0000b2732341c852b4db72824c0e3185.jpeg" },
+    { "id": 7, "src": "Images/Ayra-Starr-19-&-Dangerous-Album-Art.jpg" },
+    { "id": 8, "src": "Images/Ayra-Starr-The-Year-I-Turned-21-AlbumArtwork1.jpg" },
+    { "id": 9, "src": "Images/c76f14cd51ed597e56a2c29500acaf59.736x736x1.png" },
+    { "id": 10, "src": "Images/davido-new-album-5ive.jpg" },
+    { "id": 11, "src": "Images/download.jpeg" },
+    { "id": 12, "src": "Images/Drake.webp" },
+    { "id": 13, "src": "Images/images (1).jpeg" },
+    { "id": 14, "src": "Images/images (2).jpeg" },
+    { "id": 15, "src": "Images/images.jpeg" },
+    { "id": 16, "src": "Images/pngtree-music-sound-wave-logo-colorful-volume-vector-template-hd-images-editable-png-image_6499859.png" },
+    { "id": 17, "src": "Images/Rihanna_-_Anti.png" },
+    { "id": 18, "src": "Images/SZA_-_S.O.S.png" },
+    { "id": 19, "src": "Images/user-profile-icon-free-vector.jpg" }
+  ]
+}
